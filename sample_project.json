@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Proyecto RCI demostrativo V2",
+    "location": "Colombia",
+    "designer": "Alex Garzon",
+    "version": "2.0.0"
+  },
+  "reference_case": {
+    "risk": "Ordinario 1",
+    "response": "Respuesta rápida",
+    "standpipe_class": "Clase I",
+    "standpipes": 2,
+    "design_flow_gpm": 750,
+    "design_pressure_psi": 155.6,
+    "pump": {
+      "nominal_flow_gpm": 750,
+      "nominal_pressure_psi": 170,
+      "churn_pressure_psi": 190,
+      "pressure_150_psi": 115
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">
+<rect width="600" height="180" rx="28" fill="#17365D"/>
+<circle cx="90" cy="90" r="52" fill="#0F6B78"/>
+<path d="M90 34 C72 58,65 75,66 96 C66 125,85 143,90 146 C95 143,114 125,114 96 C115 75,108 58,90 34Z" fill="#FFFFFF"/>
+<path d="M80 111 C83 96,90 84,99 74 C98 91,96 105,90 122Z" fill="#ED7D31"/>
+<text x="165" y="80" font-family="Arial" font-size="44" font-weight="700" fill="#FFFFFF">RCI PRO Web V2</text>
+<text x="166" y="122" font-family="Arial" font-size="22" fill="#D9EAF7">Memoria hidráulica visual</text>
+</svg>
